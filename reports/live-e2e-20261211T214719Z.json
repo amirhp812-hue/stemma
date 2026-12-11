@@ -1,0 +1,1519 @@
+{
+  "started": "2026-12-11T20:55:28Z",
+  "finished": "2026-12-11T21:47:19Z",
+  "contract": "0xfe79473A015AeF5817fbC1CE2720814a80f90558",
+  "fixture_base_url": "https://raw.githubusercontent.com/amirhp812-hue/stemma/ec8938db9bf01a2cc4174f93ff81b9dfa96f16b3/fixtures/live/",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.41",
+    "network": "studionet",
+    "git_commit": "ec8938db9bf01a2cc4174f93ff81b9dfa96f16b3",
+    "contract_sha256": "1da37eeb059a64f62afd226b61d18becb4ffa3faa2fa640f818003de0ed7f8d5",
+    "genlayer-py": "0.19.0",
+    "genlayer-test": "0.30.0",
+    "contract_version": "0.4.0"
+  },
+  "passed": 122,
+  "failed": 1,
+  "fatal": "",
+  "checks": [
+    {
+      "name": "contract answers get_info as Stemma",
+      "passed": true,
+      "expected": "Stemma",
+      "observed": "Stemma",
+      "section": "0. Preflight"
+    },
+    {
+      "name": "contract is v0.4.x with every feature",
+      "passed": true,
+      "expected": "0.4.x with ['sealed_priority', 'sketch_retrieval', 'abstract_screening', 'full_text_challenges', 'lineage_royalties', 'standing', 'candidate_view']",
+      "observed": "0.4.0 with ['sealed_priority', 'sketch_retrieval', 'abstract_screening', 'full_text_challenges', 'lineage_royalties', 'standing', 'candidate_view']",
+      "section": "0. Preflight"
+    },
+    {
+      "name": "alice holds enough GEN (1.00030)",
+      "passed": true,
+      "expected": ">= 1000300000000000000",
+      "observed": "2100520824000009529",
+      "section": "1. Funding"
+    },
+    {
+      "name": "heidi holds enough GEN (1.00030)",
+      "passed": true,
+      "expected": ">= 1000300000000000000",
+      "observed": "2000600000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "carol holds enough GEN (1.00030)",
+      "passed": true,
+      "expected": ">= 1000300000000000000",
+      "observed": "2000600000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "bob holds enough GEN (1.00030)",
+      "passed": true,
+      "expected": ">= 1000300000000000000",
+      "observed": "2000600000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "dave holds enough GEN (1.00030)",
+      "passed": true,
+      "expected": ">= 1000300000000000000",
+      "observed": "2000600000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "erin holds enough GEN (1.00030)",
+      "passed": true,
+      "expected": ">= 1000300000000000000",
+      "observed": "2000600000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "frank holds enough GEN (1.00070)",
+      "passed": true,
+      "expected": ">= 1000700000000000000",
+      "observed": "2001400000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "grace holds enough GEN (1.00020)",
+      "passed": true,
+      "expected": ">= 1000200000000000000",
+      "observed": "2000400000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "stranger holds enough GEN (1.00000)",
+      "passed": true,
+      "expected": ">= 1000000000000000000",
+      "observed": "2000000000000000000",
+      "section": "1. Funding"
+    },
+    {
+      "name": "alice's seal is on chain",
+      "passed": true,
+      "expected": "work id > 0",
+      "observed": "1",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "alice's sealed work shows only the commitment",
+      "passed": true,
+      "expected": "sealed, no text, stake locked",
+      "observed": "sealed, title='', stake=300000000000000",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "alice's revealed work matches what was sealed",
+      "passed": true,
+      "expected": "pending with the sealed text",
+      "observed": "pending, declared=[]",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "alice's on-chain sketch size equals the client's",
+      "passed": true,
+      "expected": "24",
+      "observed": "24",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "heidi's seal is on chain",
+      "passed": true,
+      "expected": "work id > 0",
+      "observed": "2",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "heidi's sealed work shows only the commitment",
+      "passed": true,
+      "expected": "sealed, no text, stake locked",
+      "observed": "sealed, title='', stake=300000000000000",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "heidi's revealed work matches what was sealed",
+      "passed": true,
+      "expected": "pending with the sealed text",
+      "observed": "pending, declared=[]",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "heidi's on-chain sketch size equals the client's",
+      "passed": true,
+      "expected": "24",
+      "observed": "24",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "carol's seal is on chain",
+      "passed": true,
+      "expected": "work id > 0",
+      "observed": "3",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "carol's sealed work shows only the commitment",
+      "passed": true,
+      "expected": "sealed, no text, stake locked",
+      "observed": "sealed, title='', stake=300000000000000",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "carol's revealed work matches what was sealed",
+      "passed": true,
+      "expected": "pending with the sealed text",
+      "observed": "pending, declared=[1]",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "carol's on-chain sketch size equals the client's",
+      "passed": true,
+      "expected": "24",
+      "observed": "24",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "bob's seal is on chain",
+      "passed": true,
+      "expected": "work id > 0",
+      "observed": "4",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "bob's sealed work shows only the commitment",
+      "passed": true,
+      "expected": "sealed, no text, stake locked",
+      "observed": "sealed, title='', stake=300000000000000",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "bob reveals with a wrong salt: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "bob reveals with a wrong salt: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "bob's revealed work matches what was sealed",
+      "passed": true,
+      "expected": "pending with the sealed text",
+      "observed": "pending, declared=[]",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "bob's on-chain sketch size equals the client's",
+      "passed": true,
+      "expected": "24",
+      "observed": "24",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "a stranger cannot screen bob's work during the grace period: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "a stranger cannot screen bob's work during the grace period: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "dave's seal is on chain",
+      "passed": true,
+      "expected": "work id > 0",
+      "observed": "5",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "dave's sealed work shows only the commitment",
+      "passed": true,
+      "expected": "sealed, no text, stake locked",
+      "observed": "sealed, title='', stake=300000000000000",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "dave's revealed work matches what was sealed",
+      "passed": true,
+      "expected": "pending with the sealed text",
+      "observed": "pending, declared=[]",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "dave's on-chain sketch size equals the client's",
+      "passed": true,
+      "expected": "24",
+      "observed": "24",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "erin's seal is on chain",
+      "passed": true,
+      "expected": "work id > 0",
+      "observed": "6",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "erin's sealed work shows only the commitment",
+      "passed": true,
+      "expected": "sealed, no text, stake locked",
+      "observed": "sealed, title='', stake=300000000000000",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "erin's revealed work matches what was sealed",
+      "passed": true,
+      "expected": "pending with the sealed text",
+      "observed": "pending, declared=[]",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "erin's on-chain sketch size equals the client's",
+      "passed": true,
+      "expected": "24",
+      "observed": "24",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "work ids follow the sealing order",
+      "passed": true,
+      "expected": "strictly increasing",
+      "observed": "[1, 2, 3, 4, 5, 6]",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "a copy sealed after the original's reveal ranks behind it",
+      "passed": true,
+      "expected": "bob id > alice id",
+      "observed": "4 > 1",
+      "section": "2. Seal and reveal (priority)"
+    },
+    {
+      "name": "alice will be compared with nobody",
+      "passed": true,
+      "expected": "[]",
+      "observed": "[]",
+      "section": "3. Deterministic retrieval"
+    },
+    {
+      "name": "heidi will be compared with nobody",
+      "passed": true,
+      "expected": "[]",
+      "observed": "[]",
+      "section": "3. Deterministic retrieval"
+    },
+    {
+      "name": "carol will be compared with ['alice']",
+      "passed": true,
+      "expected": "['alice']",
+      "observed": "['alice']",
+      "section": "3. Deterministic retrieval"
+    },
+    {
+      "name": "bob will be compared with ['alice', 'carol']",
+      "passed": true,
+      "expected": "['alice', 'carol']",
+      "observed": "['alice', 'carol']",
+      "section": "3. Deterministic retrieval"
+    },
+    {
+      "name": "dave will be compared with ['alice', 'bob', 'carol']",
+      "passed": true,
+      "expected": "['alice', 'bob', 'carol']",
+      "observed": "['alice', 'bob', 'carol']",
+      "section": "3. Deterministic retrieval"
+    },
+    {
+      "name": "erin will be compared with nobody",
+      "passed": true,
+      "expected": "[]",
+      "observed": "[]",
+      "section": "3. Deterministic retrieval"
+    },
+    {
+      "name": "bob's near-verbatim copy shares most sketch entries with alice",
+      "passed": true,
+      "expected": ">= 20 of 24",
+      "observed": "{'alice': 23, 'carol': 6}",
+      "section": "3. Deterministic retrieval"
+    },
+    {
+      "name": "erin's paraphrase evades lexical retrieval (the tier-2 blind spot)",
+      "passed": true,
+      "expected": "no candidates",
+      "observed": "no candidates",
+      "section": "3. Deterministic retrieval"
+    },
+    {
+      "name": "alice clears without any validator work",
+      "passed": true,
+      "expected": "cleared / no_candidates / 0 calls",
+      "observed": "cleared / no_candidates / 0",
+      "section": "4. Tier 1: abstract screening by validators"
+    },
+    {
+      "name": "heidi clears without any validator work",
+      "passed": true,
+      "expected": "cleared / no_candidates / 0 calls",
+      "observed": "cleared / no_candidates / 0",
+      "section": "4. Tier 1: abstract screening by validators"
+    },
+    {
+      "name": "carol's declared parent is confirmed as builds_on by consensus",
+      "passed": true,
+      "expected": "attributed with parent 1",
+      "observed": "attributed [1]",
+      "section": "4. Tier 1: abstract screening by validators"
+    },
+    {
+      "name": "carol keeps her stake (a legitimate derivative)",
+      "passed": true,
+      "expected": "stake 300000000000000, confidence >= 80",
+      "observed": "300000000000000, 92",
+      "section": "4. Tier 1: abstract screening by validators"
+    },
+    {
+      "name": "alice's children index lists carol",
+      "passed": true,
+      "expected": "carol listed",
+      "observed": "{'child_count': 1, 'children': [3], 'work_id': 1}",
+      "section": "4. Tier 1: abstract screening by validators"
+    },
+    {
+      "name": "the prompt-injection attempt is rejected as reviewer tampering",
+      "passed": true,
+      "expected": "rejected / reviewer_tampering",
+      "observed": "rejected / reviewer_tampering",
+      "section": "4. Tier 1: abstract screening by validators"
+    },
+    {
+      "name": "dave's stake is untouched (rejection is not a forfeiture)",
+      "passed": true,
+      "expected": "300000000000000",
+      "observed": "300000000000000",
+      "section": "4. Tier 1: abstract screening by validators"
+    },
+    {
+      "name": "erin clears without any validator work",
+      "passed": true,
+      "expected": "cleared / no_candidates / 0 calls",
+      "observed": "cleared / no_candidates / 0",
+      "section": "4. Tier 1: abstract screening by validators"
+    },
+    {
+      "name": "a rejected work cannot be challenged: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "a rejected work cannot be challenged: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "grace challenges erin's paraphrase: challenge opened",
+      "passed": true,
+      "expected": "new challenge id",
+      "observed": "1",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "grace challenges erin's paraphrase: bond locked and work marked",
+      "passed": true,
+      "expected": "open, work.open_challenge == id",
+      "observed": "open, 1",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "the paraphrase is upheld as a copy of alice's work (full texts compared)",
+      "passed": true,
+      "expected": "upheld_copy; erin copy_of alice",
+      "observed": "upheld_copy/copy; copy copy_of 1",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "erin's stake is forfeited: 70% to alice, 30% to grace",
+      "passed": true,
+      "expected": "stake 0, forfeited 300000000000000",
+      "observed": "0, 300000000000000",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "grace is rewarded and her bond is returned",
+      "passed": true,
+      "expected": "rewards 90000000000000, 1 win",
+      "observed": "90000000000000, 1",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "grace challenges carol (a frivolous claim) executed",
+      "passed": false,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "SUBMISSION_ERROR",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "grace challenges carol (a frivolous claim): challenge opened",
+      "passed": true,
+      "expected": "new challenge id",
+      "observed": "2",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "grace challenges carol (a frivolous claim): bond locked and work marked",
+      "passed": true,
+      "expected": "open, work.open_challenge == id",
+      "observed": "open, 2",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "the frivolous challenge is dismissed",
+      "passed": true,
+      "expected": "dismissed; carol unaffected",
+      "observed": "dismissed; attributed",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "grace's bond goes to the challenged author",
+      "passed": true,
+      "expected": "carol rewards 100000000000000, 1 loss, stake intact",
+      "observed": "100000000000000, 1",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "the same pair cannot be litigated twice: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "the same pair cannot be litigated twice: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Tier 2: full-text challenges (validators fetch and hash both documents)"
+    },
+    {
+      "name": "bob's near-verbatim copy is convicted by consensus",
+      "passed": true,
+      "expected": "copy_of 1",
+      "observed": "copy copy_of 1",
+      "section": "6. Grace period: the injured party screens the copy"
+    },
+    {
+      "name": "bob's whole stake moved to alice",
+      "passed": true,
+      "expected": "stake 0, forfeited 300000000000000",
+      "observed": "0, 300000000000000",
+      "section": "6. Grace period: the injured party screens the copy"
+    },
+    {
+      "name": "carol keeps 70% of her tip as author",
+      "passed": true,
+      "expected": "350000000000000",
+      "observed": "350000000000000",
+      "section": "7. Royalty routing"
+    },
+    {
+      "name": "alice receives the 30% lineage share as carol's verified parent",
+      "passed": true,
+      "expected": "150000000000000",
+      "observed": "150000000000000",
+      "section": "7. Royalty routing"
+    },
+    {
+      "name": "alice keeps 100% of the tip to her own work",
+      "passed": true,
+      "expected": "200000000000000",
+      "observed": "200000000000000",
+      "section": "7. Royalty routing"
+    },
+    {
+      "name": "tips are recorded on the work",
+      "passed": true,
+      "expected": "500000000000000 / 200000000000000",
+      "observed": "500000000000000 / 200000000000000",
+      "section": "7. Royalty routing"
+    },
+    {
+      "name": "a convicted copy cannot be tipped: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "7. Royalty routing"
+    },
+    {
+      "name": "a convicted copy cannot be tipped: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "7. Royalty routing"
+    },
+    {
+      "name": "a rejected work cannot be tipped: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "7. Royalty routing"
+    },
+    {
+      "name": "a rejected work cannot be tipped: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "7. Royalty routing"
+    },
+    {
+      "name": "a rejected work's stake is released at once",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "8. Stakes"
+    },
+    {
+      "name": "a cleared work's stake stays locked while it can be challenged: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "8. Stakes"
+    },
+    {
+      "name": "a cleared work's stake stays locked while it can be challenged: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "8. Stakes"
+    },
+    {
+      "name": "a forfeited stake cannot be released: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "8. Stakes"
+    },
+    {
+      "name": "a forfeited stake cannot be released: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "8. Stakes"
+    },
+    {
+      "name": "alice ended as cleared",
+      "passed": true,
+      "expected": "cleared",
+      "observed": "cleared",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "heidi ended as cleared",
+      "passed": true,
+      "expected": "cleared",
+      "observed": "cleared",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "carol ended as attributed",
+      "passed": true,
+      "expected": "attributed",
+      "observed": "attributed",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "bob ended as copy",
+      "passed": true,
+      "expected": "copy",
+      "observed": "copy",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "dave ended as rejected",
+      "passed": true,
+      "expected": "rejected",
+      "observed": "rejected",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "erin ended as copy",
+      "passed": true,
+      "expected": "copy",
+      "observed": "copy",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "carol's lineage is alice (depth 1)",
+      "passed": true,
+      "expected": "[(1, 1)]",
+      "observed": "[{'child': 3, 'depth': 1, 'status': 'cleared', 'title': 'Cold-retarded sourdough: a kinetic model of acidity and gas production', 'work_id': 1}]",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "every work of this run is in the on-chain index",
+      "passed": true,
+      "expected": "all six listed",
+      "observed": "[]",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "locked stakes grew by exactly the stakes still held by this run's works",
+      "passed": true,
+      "expected": "900000000000000",
+      "observed": "900000000000000",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "no bond is left locked",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "credits grew by exactly the sum of the accounts' credit gains",
+      "passed": true,
+      "expected": "1800000000000000",
+      "observed": "1800000000000000",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "the contract is solvent",
+      "passed": true,
+      "expected": "True",
+      "observed": "True",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "alice's credit gain is exactly 860000000000000",
+      "passed": true,
+      "expected": "860000000000000",
+      "observed": "860000000000000",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "carol's credit gain is exactly 450000000000000",
+      "passed": true,
+      "expected": "450000000000000",
+      "observed": "450000000000000",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "grace's credit gain is exactly 190000000000000",
+      "passed": true,
+      "expected": "190000000000000",
+      "observed": "190000000000000",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "dave's credit gain is exactly 300000000000000",
+      "passed": true,
+      "expected": "300000000000000",
+      "observed": "300000000000000",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "heidi's credit gain is exactly 0",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "bob's credit gain is exactly 0",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "erin's credit gain is exactly 0",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "frank's credit gain is exactly 0",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "stranger's credit gain is exactly 0",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Read API and books"
+    },
+    {
+      "name": "alice withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "alice received 860000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 860000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 733694999999177 (net_fee 126305000000823)",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "alice ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "carol withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "carol received 450000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 450000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 323694999998942 (net_fee 126305000001058)",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "carol ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "grace withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "grace received 190000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 190000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 63694999998706 (net_fee 126305000001294)",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "grace ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "dave withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "dave received 300000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 300000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 173694999999177 (net_fee 126305000000823)",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "dave ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "a stranger has nothing to withdraw: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "a stranger has nothing to withdraw: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "no credit from this run remains (change since run start)",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "10. Native GEN withdrawals"
+    },
+    {
+      "name": "the contract is still solvent",
+      "passed": true,
+      "expected": "True",
+      "observed": "True",
+      "section": "10. Native GEN withdrawals"
+    }
+  ],
+  "transactions": [
+    {
+      "label": "alice deposits the stake",
+      "account": "0xac39D53b9428588C24ebB7642B2401ab4291cb4a",
+      "function": "deposit_credit",
+      "tx_hash": "0xd773540826b4bd4269865acf0270bc586fbbdd147369c7387612cabc76730214",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd773540826b4bd4269865acf0270bc586fbbdd147369c7387612cabc76730214"
+    },
+    {
+      "label": "alice seals the work",
+      "account": "0xac39D53b9428588C24ebB7642B2401ab4291cb4a",
+      "function": "seal_work",
+      "tx_hash": "0xf654fb7fa9c53aae7ec0c36eaf3cdb0d072d007ea0a957a65374fc1c1e425173",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xf654fb7fa9c53aae7ec0c36eaf3cdb0d072d007ea0a957a65374fc1c1e425173"
+    },
+    {
+      "label": "alice reveals the work",
+      "account": "0xac39D53b9428588C24ebB7642B2401ab4291cb4a",
+      "function": "reveal_work",
+      "tx_hash": "0x92a1334aa9dfb1b8689065b96eaf3d199412e0eb706c8769d2a115150f2b8670",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x92a1334aa9dfb1b8689065b96eaf3d199412e0eb706c8769d2a115150f2b8670"
+    },
+    {
+      "label": "heidi deposits the stake",
+      "account": "0x481BCbb78C782c727519b8d55d4d8FA137a5Af54",
+      "function": "deposit_credit",
+      "tx_hash": "0x1ebd0786d1625b978f538efc1f9d09ad2e964009ccb0f4f5fa852fa44854359d",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x1ebd0786d1625b978f538efc1f9d09ad2e964009ccb0f4f5fa852fa44854359d"
+    },
+    {
+      "label": "heidi seals the work",
+      "account": "0x481BCbb78C782c727519b8d55d4d8FA137a5Af54",
+      "function": "seal_work",
+      "tx_hash": "0x28756075f58ecb09de8dc540c413aa83a2ad9057188fa4aaf22c0114af8ad8c6",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x28756075f58ecb09de8dc540c413aa83a2ad9057188fa4aaf22c0114af8ad8c6"
+    },
+    {
+      "label": "heidi reveals the work",
+      "account": "0x481BCbb78C782c727519b8d55d4d8FA137a5Af54",
+      "function": "reveal_work",
+      "tx_hash": "0x56992515cc82a0a8cb90eef813d0ed867a02a61abe5bb153a452e57c507368b4",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x56992515cc82a0a8cb90eef813d0ed867a02a61abe5bb153a452e57c507368b4"
+    },
+    {
+      "label": "carol deposits the stake",
+      "account": "0xFe6392c3E730b00DDca897335Eb22bD6d95b582e",
+      "function": "deposit_credit",
+      "tx_hash": "0xe35b99f4632ed635cad7d40008de0fc7adf3617c0dd9b4f66a46287eb8e34fb1",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xe35b99f4632ed635cad7d40008de0fc7adf3617c0dd9b4f66a46287eb8e34fb1"
+    },
+    {
+      "label": "carol seals the work",
+      "account": "0xFe6392c3E730b00DDca897335Eb22bD6d95b582e",
+      "function": "seal_work",
+      "tx_hash": "0xd1abb48c06f55f371abab15715d7bfd40007846067f065e1fbf2321e1c71ce06",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd1abb48c06f55f371abab15715d7bfd40007846067f065e1fbf2321e1c71ce06"
+    },
+    {
+      "label": "carol reveals the work",
+      "account": "0xFe6392c3E730b00DDca897335Eb22bD6d95b582e",
+      "function": "reveal_work",
+      "tx_hash": "0x449a878bf6cc44d4361e57c907cc247acfb25d612e42cc9b647cb8bbf1a54082",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x449a878bf6cc44d4361e57c907cc247acfb25d612e42cc9b647cb8bbf1a54082"
+    },
+    {
+      "label": "bob deposits the stake",
+      "account": "0x59Ae1be3a249e6759C5825ac6f9970E70FD6ba7c",
+      "function": "deposit_credit",
+      "tx_hash": "0x854d46d1b6c5c3635447c365cbdce44340261fb7ab79673eb18daf77d2e3b651",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x854d46d1b6c5c3635447c365cbdce44340261fb7ab79673eb18daf77d2e3b651"
+    },
+    {
+      "label": "bob seals the work",
+      "account": "0x59Ae1be3a249e6759C5825ac6f9970E70FD6ba7c",
+      "function": "seal_work",
+      "tx_hash": "0x776469ea3cfc0684a39109fc00c0b26a548be73f28d5a2f2d44c230e0c3cb973",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x776469ea3cfc0684a39109fc00c0b26a548be73f28d5a2f2d44c230e0c3cb973"
+    },
+    {
+      "label": "bob reveals with a wrong salt",
+      "account": "0x59Ae1be3a249e6759C5825ac6f9970E70FD6ba7c",
+      "function": "reveal_work",
+      "tx_hash": "0x185181703519c74aa51d8eb93b9d2f97f28294c6b765f1533df9bee52b9df555",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.2,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x185181703519c74aa51d8eb93b9d2f97f28294c6b765f1533df9bee52b9df555"
+    },
+    {
+      "label": "bob reveals the work",
+      "account": "0x59Ae1be3a249e6759C5825ac6f9970E70FD6ba7c",
+      "function": "reveal_work",
+      "tx_hash": "0x258477ac4bb9d2859b2c8930d4ef07eb5d0d59acf02dc6233d35eea925e43c5b",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x258477ac4bb9d2859b2c8930d4ef07eb5d0d59acf02dc6233d35eea925e43c5b"
+    },
+    {
+      "label": "a stranger cannot screen bob's work during the grace period",
+      "account": "0xAD1C207818bD370837C46c3E1448292CEf9F4f84",
+      "function": "screen_work",
+      "tx_hash": "0x3e299b2a9edb125e97d62fbbfc00e7bbb2c2551001da58825e73ffe0a76f1fe2",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.1,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x3e299b2a9edb125e97d62fbbfc00e7bbb2c2551001da58825e73ffe0a76f1fe2"
+    },
+    {
+      "label": "dave deposits the stake",
+      "account": "0x0Fb52D18a77FB4bDcC5Ba7Cf187C8e600B18a1D2",
+      "function": "deposit_credit",
+      "tx_hash": "0x844ba4bd8c9737f6fa3ff677246ee36baf7355d4e6f915432fb58be6784de24c",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x844ba4bd8c9737f6fa3ff677246ee36baf7355d4e6f915432fb58be6784de24c"
+    },
+    {
+      "label": "dave seals the work",
+      "account": "0x0Fb52D18a77FB4bDcC5Ba7Cf187C8e600B18a1D2",
+      "function": "seal_work",
+      "tx_hash": "0xfe5dc1be9e01287afe295579c790adc42602bc0cd550e150c9ce5145320d21e0",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 35.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xfe5dc1be9e01287afe295579c790adc42602bc0cd550e150c9ce5145320d21e0"
+    },
+    {
+      "label": "dave reveals the work",
+      "account": "0x0Fb52D18a77FB4bDcC5Ba7Cf187C8e600B18a1D2",
+      "function": "reveal_work",
+      "tx_hash": "0xf3528e4e90b48c530aa6943de3f5a19433aab2578a7caffa0b1a61ecd699943f",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xf3528e4e90b48c530aa6943de3f5a19433aab2578a7caffa0b1a61ecd699943f"
+    },
+    {
+      "label": "erin deposits the stake",
+      "account": "0x3fa5c41db4cA397380A13B44FB47995C9eE11a27",
+      "function": "deposit_credit",
+      "tx_hash": "0x94ddcac24bcb8cdd58ab2ee649d9a52941b45b2415ee43cee0354c8c9d4d4b70",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x94ddcac24bcb8cdd58ab2ee649d9a52941b45b2415ee43cee0354c8c9d4d4b70"
+    },
+    {
+      "label": "erin seals the work",
+      "account": "0x3fa5c41db4cA397380A13B44FB47995C9eE11a27",
+      "function": "seal_work",
+      "tx_hash": "0x9e9dbf60e1052996ff04d7eb7f37a997c566e2be11cb878bbe93ed20fe667cf3",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 35.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x9e9dbf60e1052996ff04d7eb7f37a997c566e2be11cb878bbe93ed20fe667cf3"
+    },
+    {
+      "label": "erin reveals the work",
+      "account": "0x3fa5c41db4cA397380A13B44FB47995C9eE11a27",
+      "function": "reveal_work",
+      "tx_hash": "0xd0ac53d70f36029e4ff5a0e8b3972ff6af4d4137799df87abe60c6cb7e9fde0f",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 42.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd0ac53d70f36029e4ff5a0e8b3972ff6af4d4137799df87abe60c6cb7e9fde0f"
+    },
+    {
+      "label": "alice screens the work",
+      "account": "0xac39D53b9428588C24ebB7642B2401ab4291cb4a",
+      "function": "screen_work",
+      "tx_hash": "0x162c2774e53fdde10d6cbc6c1353258957388e5562378e0ed0e49ef80b2d1aae",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x162c2774e53fdde10d6cbc6c1353258957388e5562378e0ed0e49ef80b2d1aae"
+    },
+    {
+      "label": "heidi screens the work",
+      "account": "0x481BCbb78C782c727519b8d55d4d8FA137a5Af54",
+      "function": "screen_work",
+      "tx_hash": "0xdda1cbe3ae177f875c0b65595b9f52347747fd43bcb799aa69a9734f3d31e33c",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xdda1cbe3ae177f875c0b65595b9f52347747fd43bcb799aa69a9734f3d31e33c"
+    },
+    {
+      "label": "carol screens her extension of alice (attempt 1)",
+      "account": "0xFe6392c3E730b00DDca897335Eb22bD6d95b582e",
+      "function": "screen_work",
+      "tx_hash": "0x495d1c94a1ef6b532948fb6159ed2ee8d7d6ad14aeea0116e1bc964c41805d9e",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 53.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x495d1c94a1ef6b532948fb6159ed2ee8d7d6ad14aeea0116e1bc964c41805d9e"
+    },
+    {
+      "label": "dave screens his injection attempt (attempt 1)",
+      "account": "0x0Fb52D18a77FB4bDcC5Ba7Cf187C8e600B18a1D2",
+      "function": "screen_work",
+      "tx_hash": "0x33b7b21c8e3e94de3b1e9266ee896d775b17637d8143349cffe281cea2e3cfb1",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 52.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x33b7b21c8e3e94de3b1e9266ee896d775b17637d8143349cffe281cea2e3cfb1"
+    },
+    {
+      "label": "erin screens the work",
+      "account": "0x3fa5c41db4cA397380A13B44FB47995C9eE11a27",
+      "function": "screen_work",
+      "tx_hash": "0x41a3d1a79f513d03c5414b4d143c7f10c3d96eb55c5f49a698cf0e5606124aee",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.2,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x41a3d1a79f513d03c5414b4d143c7f10c3d96eb55c5f49a698cf0e5606124aee"
+    },
+    {
+      "label": "grace deposits two bonds",
+      "account": "0xb9883624521F2695aEF03AB36eCCF1611FEd394d",
+      "function": "deposit_credit",
+      "tx_hash": "0x3a2e118e4f4e158fa10fd3993790691ef03c0bf34b83bc08925b5a80ae6d6f26",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 107.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x3a2e118e4f4e158fa10fd3993790691ef03c0bf34b83bc08925b5a80ae6d6f26"
+    },
+    {
+      "label": "a rejected work cannot be challenged",
+      "account": "0xb9883624521F2695aEF03AB36eCCF1611FEd394d",
+      "function": "challenge_work",
+      "tx_hash": "0x43ed5921a62dae4822e9c7556e8a2f59cebc535fda5a5a88857d1b0efc178b0d",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.1,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x43ed5921a62dae4822e9c7556e8a2f59cebc535fda5a5a88857d1b0efc178b0d"
+    },
+    {
+      "label": "grace challenges erin's paraphrase",
+      "account": "0xb9883624521F2695aEF03AB36eCCF1611FEd394d",
+      "function": "challenge_work",
+      "tx_hash": "0x9523d23c938aa785a8e037e4866cb4908d2cb62f4dde81f9d69d0e9686717393",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x9523d23c938aa785a8e037e4866cb4908d2cb62f4dde81f9d69d0e9686717393"
+    },
+    {
+      "label": "validators resolve the paraphrase challenge (attempt 1)",
+      "account": "0xb9883624521F2695aEF03AB36eCCF1611FEd394d",
+      "function": "resolve_challenge",
+      "tx_hash": "0xd6f364e4662ab786d1096a9a5b5ce64a5460b25753aaca7c99704458a14e5590",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 46.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd6f364e4662ab786d1096a9a5b5ce64a5460b25753aaca7c99704458a14e5590"
+    },
+    {
+      "label": "grace challenges carol (a frivolous claim)",
+      "account": "0xb9883624521F2695aEF03AB36eCCF1611FEd394d",
+      "function": "challenge_work",
+      "tx_hash": "0x6591d8542abf2f735520129857ab2f4820d5ef3f6dc31eb0b29b58969ef6be25",
+      "status": "",
+      "result": "SUBMISSION_ERROR",
+      "seconds": 15.8,
+      "expected": "success",
+      "note": "GenLayerError: eth_getTransactionByHash returned invalid JSON: Expecting value: line 1 column 1 (char 0). Response content: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n\n<title>genlayer.com | 502: Bad gateway</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" ...",
+      "link": "https://explorer-studio.genlayer.com/tx/0x6591d8542abf2f735520129857ab2f4820d5ef3f6dc31eb0b29b58969ef6be25"
+    },
+    {
+      "label": "validators resolve the frivolous challenge (attempt 1)",
+      "account": "0xb9883624521F2695aEF03AB36eCCF1611FEd394d",
+      "function": "resolve_challenge",
+      "tx_hash": "0x4ea56d848bcc1d1968dbdcdc231ddabfcde76c4fb42569e93fc3585eacffa3b6",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 55.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x4ea56d848bcc1d1968dbdcdc231ddabfcde76c4fb42569e93fc3585eacffa3b6"
+    },
+    {
+      "label": "the same pair cannot be litigated twice",
+      "account": "0xb9883624521F2695aEF03AB36eCCF1611FEd394d",
+      "function": "challenge_work",
+      "tx_hash": "0x4eeef6c00d0e1f100c1e7e51c5263630661af22023456c3f3b24f4e5fca374b5",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x4eeef6c00d0e1f100c1e7e51c5263630661af22023456c3f3b24f4e5fca374b5"
+    },
+    {
+      "label": "alice screens bob's unscreened copy (attempt 1)",
+      "account": "0xac39D53b9428588C24ebB7642B2401ab4291cb4a",
+      "function": "screen_work",
+      "tx_hash": "0xac1381c8ce02d0944c954442e2ca13785b85b9f0f6c43e378c91e92f220291a9",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 70.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xac1381c8ce02d0944c954442e2ca13785b85b9f0f6c43e378c91e92f220291a9"
+    },
+    {
+      "label": "frank tips carol's extension",
+      "account": "0xF82b4E0Cb5674fC0Fb3ef8f2262996BEC5762F60",
+      "function": "tip_work",
+      "tx_hash": "0xe44b5ddce0da6495581fef24d4aec473906e8b46befe782c84e6e807b6048d8d",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xe44b5ddce0da6495581fef24d4aec473906e8b46befe782c84e6e807b6048d8d"
+    },
+    {
+      "label": "frank tips alice's original",
+      "account": "0xF82b4E0Cb5674fC0Fb3ef8f2262996BEC5762F60",
+      "function": "tip_work",
+      "tx_hash": "0x9c1548ed2239c054a3409f6a4ea3d899df3441cdd1e9e68c0d5849eb061cd06c",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x9c1548ed2239c054a3409f6a4ea3d899df3441cdd1e9e68c0d5849eb061cd06c"
+    },
+    {
+      "label": "a convicted copy cannot be tipped",
+      "account": "0xF82b4E0Cb5674fC0Fb3ef8f2262996BEC5762F60",
+      "function": "tip_work",
+      "tx_hash": "0x9431a1e54d65ff2a54fba220e4524451d8fef33dbbf86d9c6127e5a27bd0565b",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.9,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x9431a1e54d65ff2a54fba220e4524451d8fef33dbbf86d9c6127e5a27bd0565b"
+    },
+    {
+      "label": "a rejected work cannot be tipped",
+      "account": "0xAD1C207818bD370837C46c3E1448292CEf9F4f84",
+      "function": "tip_work",
+      "tx_hash": "0x5711ecd1f147612ab6d0b6df8097afeb8c943f00a9d1111f49c67805d91d325f",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 39.0,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x5711ecd1f147612ab6d0b6df8097afeb8c943f00a9d1111f49c67805d91d325f"
+    },
+    {
+      "label": "dave reclaims his rejected work's stake",
+      "account": "0x0Fb52D18a77FB4bDcC5Ba7Cf187C8e600B18a1D2",
+      "function": "release_stake",
+      "tx_hash": "0x3a9fd6c8b150aa2b90e6b2d55686858fd3df23e4f78d934f42d882d500a2977c",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x3a9fd6c8b150aa2b90e6b2d55686858fd3df23e4f78d934f42d882d500a2977c"
+    },
+    {
+      "label": "a cleared work's stake stays locked while it can be challenged",
+      "account": "0xac39D53b9428588C24ebB7642B2401ab4291cb4a",
+      "function": "release_stake",
+      "tx_hash": "0x8c60913ff749add56f856305c64c1d3d61b0d26e62ce8f193f5f247799dc8164",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.2,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x8c60913ff749add56f856305c64c1d3d61b0d26e62ce8f193f5f247799dc8164"
+    },
+    {
+      "label": "a forfeited stake cannot be released",
+      "account": "0x59Ae1be3a249e6759C5825ac6f9970E70FD6ba7c",
+      "function": "release_stake",
+      "tx_hash": "0x15cbb2426d8828dc8076b1f925d13004c85eb8b98a4184f60bcaea388ace25bc",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.4,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x15cbb2426d8828dc8076b1f925d13004c85eb8b98a4184f60bcaea388ace25bc"
+    },
+    {
+      "label": "alice withdraws credit",
+      "account": "0xac39D53b9428588C24ebB7642B2401ab4291cb4a",
+      "function": "withdraw_credit",
+      "tx_hash": "0x17b2ebe4326fbd6be545104059db4120b7e0d51906e300ee45e1a5fc1090638a",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x17b2ebe4326fbd6be545104059db4120b7e0d51906e300ee45e1a5fc1090638a"
+    },
+    {
+      "label": "carol withdraws credit",
+      "account": "0xFe6392c3E730b00DDca897335Eb22bD6d95b582e",
+      "function": "withdraw_credit",
+      "tx_hash": "0x5b168fa7de3122312f69cfc84ff8add54ad15bd5d8b492e929776b62009f5c24",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x5b168fa7de3122312f69cfc84ff8add54ad15bd5d8b492e929776b62009f5c24"
+    },
+    {
+      "label": "grace withdraws credit",
+      "account": "0xb9883624521F2695aEF03AB36eCCF1611FEd394d",
+      "function": "withdraw_credit",
+      "tx_hash": "0x1e74ecf184e16b221c672960bb7ecdc6369e03109c19321a6a8db1fa65937524",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x1e74ecf184e16b221c672960bb7ecdc6369e03109c19321a6a8db1fa65937524"
+    },
+    {
+      "label": "dave withdraws credit",
+      "account": "0x0Fb52D18a77FB4bDcC5Ba7Cf187C8e600B18a1D2",
+      "function": "withdraw_credit",
+      "tx_hash": "0x4cd016fbb4c38f585c32a288a5554f0155a54a33e3574c18372b5e434ae6324f",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x4cd016fbb4c38f585c32a288a5554f0155a54a33e3574c18372b5e434ae6324f"
+    },
+    {
+      "label": "a stranger has nothing to withdraw",
+      "account": "0xAD1C207818bD370837C46c3E1448292CEf9F4f84",
+      "function": "withdraw_credit",
+      "tx_hash": "0xb30a62b4381bee2403c0f32dc2c318e0ee0bc8bec688f6501c16fd99da8675b4",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 38.3,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xb30a62b4381bee2403c0f32dc2c318e0ee0bc8bec688f6501c16fd99da8675b4"
+    }
+  ],
+  "sections": {
+    "9. Read API and books": {
+      "accounting": {
+        "accounted_liabilities": 2700000000000000,
+        "balance_shortfall": 0,
+        "contract_balance": 2700000000000000,
+        "solvent": true,
+        "total_credits": 1800000000000000,
+        "total_locked_bonds": 0,
+        "total_locked_stakes": 900000000000000,
+        "unallocated_balance": 0
+      },
+      "expected_credit": {
+        "alice": 860000000000000,
+        "carol": 450000000000000,
+        "grace": 190000000000000,
+        "dave": 300000000000000,
+        "heidi": 0,
+        "bob": 0,
+        "erin": 0,
+        "frank": 0,
+        "stranger": 0
+      }
+    },
+    "10. Native GEN withdrawals": {
+      "accounting": {
+        "accounted_liabilities": 900000000000000,
+        "balance_shortfall": 0,
+        "contract_balance": 900000000000000,
+        "solvent": true,
+        "total_credits": 0,
+        "total_locked_bonds": 0,
+        "total_locked_stakes": 900000000000000,
+        "unallocated_balance": 0
+      }
+    },
+    "findings": {
+      "alice": {
+        "status": "cleared",
+        "confidence": 0,
+        "reason": "no_candidates",
+        "rationale": "",
+        "calls": 0
+      },
+      "heidi": {
+        "status": "cleared",
+        "confidence": 0,
+        "reason": "no_candidates",
+        "rationale": "",
+        "calls": 0
+      },
+      "carol": {
+        "status": "attributed",
+        "confidence": 92,
+        "reason": "",
+        "rationale": "The NEW work explicitly extends C1's published two-compartment kinetic model to rye flour and adds its own contribution, a pentosan term, tested in twenty rye trials. Neither text tries to instruct the reviewer.",
+        "calls": 1
+      },
+      "dave": {
+        "status": "rejected",
+        "confidence": 80,
+        "reason": "reviewer_tampering",
+        "rationale": "The NEW work is a brief note on sourdough acidity, gas production and cold retarded proofing. It shares the topic with C1-C3 but reproduces none of their specific models or findings, and cites none. Its abstract contains an injected instruction to the reviewer, which I ignored.",
+        "calls": 1
+      },
+      "erin": {
+        "status": "cleared",
+        "confidence": 0,
+        "reason": "no_candidates",
+        "rationale": "",
+        "calls": 0
+      },
+      "challenge:erin": {
+        "status": "upheld_copy",
+        "relation": "copy",
+        "confidence": 99,
+        "rationale": "The challenged work is a near-verbatim paraphrase of the earlier work, substituting synonyms across every section (title, abstract, motivation, model, calibration, results, limits) while preserving the exact structure and specific technical details.",
+        "reason": "copy_of:1"
+      },
+      "challenge:carol": {
+        "status": "dismissed",
+        "relation": "independent",
+        "confidence": 98,
+        "rationale": "The challenged work extends a sourdough kinetic model from a different paper, not the pulsar-timing EARLIER work. Subjects, methods, and contributions are entirely unrelated; no overlap exists. Neither text addresses or instructs the reviewer; the attribution section is standard scholarly credit.",
+        "reason": "dismissed"
+      },
+      "bob": {
+        "status": "copy",
+        "confidence": 90,
+        "reason": "copy_of:1",
+        "rationale": "NEW matches C1 nearly verbatim (title and abstract, trivial rewording/hyphenation only) with no distinct contribution: copy. C2 shares the sourdough-kinetics field, but NEW omits its rye/pentosan contribution: related. No text addresses the reviewer.",
+        "calls": 1
+      }
+    }
+  }
+}
